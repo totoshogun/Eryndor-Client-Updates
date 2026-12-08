@@ -1,6 +1,15 @@
 # Realm Dispatches
 
-## Update - 19 September 2026
+## Welcome to the Test!
 
-Nothing to see here, press Play.
+Thanks for helping us test Eryndor.
 
+### What to do
+- Play and try everything
+- Report any bugs you find
+- Break my game!
+
+### How to report a bug
+Press [color=#EAC266]**Report Bug**[/color] under the minimap.
+
+> Have fun!

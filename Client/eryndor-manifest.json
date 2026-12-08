@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "Version": "2026.12.08.201824",
+  "Version": "2026.12.08.213505",
   "Repository": "totoshogun/Eryndor-Client-Updates",
   "Branch": "main",
   "ProtectedPaths": [
@@ -18,7 +18,9 @@
     "Eryndor Launcher.runtimeconfig.json",
     "Eryndor.Updater.Core.dll",
     "Eryndor.Updater.Core.xml",
-    "Launcher"
+    "Launcher",
+    "eryndor-news.md",
+    "eryndor-news.txt"
   ],
   "Files": [
     {
@@ -44,7 +46,7 @@
     {
       "Path": "Eryndor Client.dll",
       "Size": 655360,
-      "Sha256": "0c06cc972f22affb1bd1450dcd1a957bfed1447f0ed8abbae41ef49f0552db25"
+      "Sha256": "dd2d3027f29e9293be3a222041a1a625c32b02c706963b5b647e906aa056d97b"
     },
     {
       "Path": "Eryndor Client.exe",
@@ -64,17 +66,17 @@
     {
       "Path": "Icon.bmp",
       "Size": 262198,
-      "Sha256": "a2b7915be5bbc69b501e8868979bacd71f8349d88e489ab004d3149d19e9ad1f"
+      "Sha256": "9eda7001e60fedf8adbbda1dee1aebf97cedf3d3d9b88dad622ea41cc278caf8"
     },
     {
       "Path": "Intersect Client Core.dll",
-      "Size": 19275264,
-      "Sha256": "e1bb66f11ccc4431bdfd0bf08b97c324ec2267357fdf75b25e0ba408321bb77b"
+      "Size": 19280896,
+      "Sha256": "3f33737fc19d8e67be4f94294e36b07f5327ff7d235c2300010ba995c69a144b"
     },
     {
       "Path": "Intersect Core.dll",
       "Size": 580096,
-      "Sha256": "df118eb4d8bce354b9d8e00232478042da8f7b57e8ffb1cff21984b5463fe5fc"
+      "Sha256": "64310ad467300050d8ac93977242a1f98071c14df7e46180f4e0f4896effd561"
     },
     {
       "Path": "Intersect.Building.dll",
@@ -83,13 +85,13 @@
     },
     {
       "Path": "Intersect.Client.Framework.dll",
-      "Size": 1127424,
-      "Sha256": "e89344865eab14518b823fade102a1b12aac3d9523207d178141475e57a3a21f"
+      "Size": 1136640,
+      "Sha256": "8ada68fae4b79e2971d9534262b85b8ab9c75d89737aec98762e45cb02cd3d50"
     },
     {
       "Path": "Intersect.Framework.Core.dll",
-      "Size": 1499136,
-      "Sha256": "eb3d54fb6c15a3d83833a5d8e24b611dba6030146673885f8c6927fb1637230b"
+      "Size": 1502208,
+      "Sha256": "75687d50036396619ffd46d778b77be1f3781f147d16e0225f8de7ecedd299be"
     },
     {
       "Path": "Intersect.Framework.dll",
@@ -99,7 +101,7 @@
     {
       "Path": "Intersect.Network.dll",
       "Size": 437760,
-      "Sha256": "792c0db613a528c635753d0c5553ee9c2f6b087899ce7f0301042285e0691df7"
+      "Sha256": "6d454f13975218451805b4263bdbb3e0160de1f4691fd896c709e583de06137f"
     },
     {
       "Path": "Intersect.Rsa.dll",
@@ -1302,16 +1304,6 @@
       "Sha256": "8deefdcdb4cf56e7a838eb3ff4f9dec9505ab06cde2d9c9ad9a5a2481a092f97"
     },
     {
-      "Path": "eryndor-news.md",
-      "Size": 85,
-      "Sha256": "05e2bc0da5008be0d987a98345d9d9b0aec2c1a9cf8c236ef22796a6687eb9d9"
-    },
-    {
-      "Path": "eryndor-news.txt",
-      "Size": 85,
-      "Sha256": "05e2bc0da5008be0d987a98345d9d9b0aec2c1a9cf8c236ef22796a6687eb9d9"
-    },
-    {
       "Path": "es/Microsoft.VisualStudio.Validation.resources.dll",
       "Size": 14760,
       "Sha256": "d5f1bff4e7b51b2e4d2eb115b50f9a4c719787d75c396cae559b66c22f2acabf"
@@ -1683,8 +1675,8 @@
     },
     {
       "Path": "resources/client_strings.json",
-      "Size": 78992,
-      "Sha256": "fb4086e3f8b5764109738f1a513bd3e6723c5759e283c930ff47c258b90cbe89"
+      "Size": 79502,
+      "Sha256": "155e88d282a3e29daaf6ed31dc0c96e91f9fd044d919cc552b48c759d4915667"
     },
     {
       "Path": "resources/config.json",
@@ -9427,6 +9419,11 @@
       "Sha256": "5181deec1fc5ea097514cf99d415c7dd8aae2bd53dd8e9abb8199c663d123422"
     },
     {
+      "Path": "resources/gui/nr_welcome_frame.png",
+      "Size": 3460,
+      "Sha256": "cb5bca29e28c151ed0ba42a0228d0e989f3eee4acb6f9831df3b39312435a070"
+    },
+    {
       "Path": "resources/gui/nr_window_character.png",
       "Size": 35204,
       "Sha256": "221ebb9476913703561b12fa9c631562c907bc71e37a3a20b5d2c3ae3bd97b78"
@@ -12338,18 +12335,18 @@
     },
     {
       "Path": "resources/misc/nameplate_badge_elite.png",
-      "Size": 7896,
-      "Sha256": "2f08c0f6d28ec6372eb0a8a2e9990784fdd13903993184d5a6e7bf63b252353b"
+      "Size": 1307,
+      "Sha256": "e576e15895dcec2d5b85264e021f5a3768e0d01f118373b2acaa6ff0b83ee764"
     },
     {
       "Path": "resources/misc/nameplate_badge_rare.png",
-      "Size": 5733,
-      "Sha256": "4772417bade708354c0369e8f3d945ee647a3d016768c3c49052dcdc8a0ed6b0"
+      "Size": 1141,
+      "Sha256": "72ad4885dc7f835fba72fde8f86515c83b0eebdf68d0512e829b027db7afb007"
     },
     {
       "Path": "resources/misc/nameplate_badge_rare_elite.png",
-      "Size": 7599,
-      "Sha256": "4782e04a3bf5ee3ed97b77ca88fc19f80589a4cd3b97384c68f3c002a7c9e395"
+      "Size": 1295,
+      "Sha256": "49c09251beea314b564271aa31c6b6f15adbadcda9aa57e53aea47c351bb931e"
     },
     {
       "Path": "resources/misc/nameplate_badge_vendor.png",

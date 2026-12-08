@@ -50,7 +50,9 @@
     "SelectMe": "Me",
     "SelectMeTooltip": "Select your own character as the target.",
     "WorldTools": "World / Self",
-    "PlayerTools": "Player Tools"
+    "PlayerTools": "Player Tools",
+    "WelcomeMessage": "Welcome message for new characters",
+    "WelcomeMessageTooltip": "Shown once, to an account's first character. This turns it on or off for the whole server."
   },
   "Alerts": {
     "FallbackTitle": "Alert",
@@ -1712,6 +1714,16 @@
   },
   "Announcement": {
     "Header": "ANNOUNCEMENT"
+  },
+  "Welcome": {
+    "FoundBug": "Found a bug? Press",
+    "HaveFun": "Have fun!",
+    "Hello": "Welcome, adventurer!",
+    "Start": "Start Playing",
+    "Thanks": "Thank you for helping us test Eryndor.",
+    "Title": "Welcome to Eryndor",
+    "TryEverything": "Play and try everything.",
+    "Where": "under the minimap."
   },
   "BugReport": {
     "About": "What is it about?",
