@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "Version": "2026.12.08.213505",
+  "Version": "2026.12.08.214328",
   "Repository": "totoshogun/Eryndor-Client-Updates",
   "Branch": "main",
   "ProtectedPaths": [
@@ -40,8 +40,8 @@
     },
     {
       "Path": "Eryndor Client.deps.json",
-      "Size": 119328,
-      "Sha256": "8972b9fcaf0b9e8bb9431377994bbbe1a045ca69e7fce6f4ae78ba895c44b437"
+      "Size": 122425,
+      "Sha256": "157325bbf400f6de76d0c487dc4170fa9a756b490dfe75279c767f987f6ad615"
     },
     {
       "Path": "Eryndor Client.dll",
@@ -55,8 +55,8 @@
     },
     {
       "Path": "Eryndor Client.runtimeconfig.json",
-      "Size": 358,
-      "Sha256": "c00b42e04642331c2a6a6b11c293ee9d39f669163e8dc13b6a4dc68216c9b1b6"
+      "Size": 372,
+      "Sha256": "882603fd1421833fa79a49404e19e19b6118e6399b75d7c188e800db6c5ea09b"
     },
     {
       "Path": "Hardware.Info.dll",
@@ -115,8 +115,8 @@
     },
     {
       "Path": "LICENSE.md",
-      "Size": 1080,
-      "Sha256": "d85ab62d957c6264d18dd6d5a94bedec335adadcc6c7fcacf2f4bfeab89b7d6d"
+      "Size": 1101,
+      "Sha256": "4f1e9dd0a42f55fe42eee53ba10cc8624abcb00769946a9042747f5ff5ddf2d0"
     },
     {
       "Path": "LiteNetLib.dll",
@@ -1675,8 +1675,8 @@
     },
     {
       "Path": "resources/client_strings.json",
-      "Size": 79502,
-      "Sha256": "155e88d282a3e29daaf6ed31dc0c96e91f9fd044d919cc552b48c759d4915667"
+      "Size": 81249,
+      "Sha256": "a29f85feabfdbea63e278064b87e41a4229d8f8208d2334d8d02f3fe7678adce"
     },
     {
       "Path": "resources/config.json",
@@ -1685,13 +1685,13 @@
     },
     {
       "Path": "resources/credits.json",
-      "Size": 120252,
-      "Sha256": "2ab76b62299d5448bfb61ebf203d1a82e7b16abf2b1f289a02120b38659712a1"
+      "Size": 126217,
+      "Sha256": "788270effbbcb3f85397b0fa435d2a70700e75a32b3c166d1239d3b389366cd1"
     },
     {
       "Path": "resources/cursors/editor_brush.json",
-      "Size": 57,
-      "Sha256": "43b247108e96aaa3ae5afa3a1bdf91ed32b9392b4666ac6cbd26491fab8b7703"
+      "Size": 62,
+      "Sha256": "d5611f2e57ec0fb5fabd01490ecf4ae9c1a9b88b21f31e686c96c5ff7656ddd0"
     },
     {
       "Path": "resources/cursors/editor_brush.png",
@@ -1700,8 +1700,8 @@
     },
     {
       "Path": "resources/cursors/editor_dropper.json",
-      "Size": 58,
-      "Sha256": "f0535f2606c1ac05a3e844a07f2393190f70664a9a75932e9563d0c49bf45455"
+      "Size": 63,
+      "Sha256": "446ec72a93329d9e236710b26adeaf259ac2de413e43c49839b19dc09a8c3394"
     },
     {
       "Path": "resources/cursors/editor_dropper.png",
@@ -1710,8 +1710,8 @@
     },
     {
       "Path": "resources/cursors/editor_erase.json",
-      "Size": 58,
-      "Sha256": "b2fac33c8eb8267c964d40715608e4096a13fdc50b73ef72a276393019f6970c"
+      "Size": 63,
+      "Sha256": "0f5e04ed889a6d1ff3f1239ba75872e5b2a2a7fee2feb164c664516f341110a5"
     },
     {
       "Path": "resources/cursors/editor_erase.png",
@@ -1720,8 +1720,8 @@
     },
     {
       "Path": "resources/cursors/editor_fill.json",
-      "Size": 58,
-      "Sha256": "a747d3c9bccbe7926ca3fd82c182255e2d351553d3d65bb4de44ebe218c117a7"
+      "Size": 63,
+      "Sha256": "b5fd1a5483f426de5db5442b85d304b1a23dd90b3498fa7d50b685a0dfe5fc6b"
     },
     {
       "Path": "resources/cursors/editor_fill.png",
@@ -1730,8 +1730,8 @@
     },
     {
       "Path": "resources/cursors/editor_rectangle.json",
-      "Size": 57,
-      "Sha256": "280b1e36c81429b2ad58aaf8e739d010b310c11ada2ef183db1636c105efca2a"
+      "Size": 62,
+      "Sha256": "6f620f995d836ce512688c7db497a0dcacd03a300648e702338471aa0de42b72"
     },
     {
       "Path": "resources/cursors/editor_rectangle.png",
@@ -1740,8 +1740,8 @@
     },
     {
       "Path": "resources/cursors/editor_selection.json",
-      "Size": 57,
-      "Sha256": "bf71e1db2810c0d5a738a7d44d778701273acb3e31e44067b96bb0abd3e7f99f"
+      "Size": 62,
+      "Sha256": "c836fc455d4eb937d3b31a242ec6f9c1e3c1895896a006ddde5c4e06dc155960"
     },
     {
       "Path": "resources/cursors/editor_selection.png",
@@ -2470,8 +2470,8 @@
     },
     {
       "Path": "resources/entities/crab.anim.json",
-      "Size": 27,
-      "Sha256": "6893b42c31c58ba30621e2c55e811959a755a4f5588923dc24a13d22e94af614"
+      "Size": 28,
+      "Sha256": "9986ebffca4220608ac04a71ccdc8b2a784afa1660154fce0cfb881e981c2eaf"
     },
     {
       "Path": "resources/entities/crab.png",
@@ -3655,8 +3655,8 @@
     },
     {
       "Path": "resources/entities/orc_brute.anim.json",
-      "Size": 51,
-      "Sha256": "272406dfac1b6b2cca51025ac33559e5de4547c2e13d44991603851a0b73474b"
+      "Size": 52,
+      "Sha256": "0eb2f6c54077f3d3cf17dbfce1612e9eb0444a59d4e3dac47ae35bce8594cb07"
     },
     {
       "Path": "resources/entities/orc_brute.png",
@@ -3690,8 +3690,8 @@
     },
     {
       "Path": "resources/entities/orc_brute_unarmed.anim.json",
-      "Size": 51,
-      "Sha256": "272406dfac1b6b2cca51025ac33559e5de4547c2e13d44991603851a0b73474b"
+      "Size": 52,
+      "Sha256": "0eb2f6c54077f3d3cf17dbfce1612e9eb0444a59d4e3dac47ae35bce8594cb07"
     },
     {
       "Path": "resources/entities/orc_brute_unarmed.png",
@@ -3825,8 +3825,8 @@
     },
     {
       "Path": "resources/entities/pobble.anim.json",
-      "Size": 51,
-      "Sha256": "8dd283e47e1f013bdb225c4b5acbac6dcb1ea71281c5c78456f9a794a0a9ff1f"
+      "Size": 52,
+      "Sha256": "d94c4b802c254f4f0bc15386dd903545dc9d1d1f7e20f75ef940a1e8ad56f45d"
     },
     {
       "Path": "resources/entities/pobble.png",
@@ -4100,8 +4100,8 @@
     },
     {
       "Path": "resources/footstep_particles.json",
-      "Size": 129,
-      "Sha256": "4ac68b6450dc9c0d422a184dd2d30a757be29de66ba16ac9d23aa1bed1ec48c9"
+      "Size": 136,
+      "Sha256": "44200470b8ecad7ea3a0ce4dc6d36aa32fc3f8e61ae969479eb09735a453c427"
     },
     {
       "Path": "resources/gui/AnnouncementWindow.png",
@@ -6685,28 +6685,28 @@
     },
     {
       "Path": "resources/gui/layouts/game/AdminWindow.json",
-      "Size": 269725,
-      "Sha256": "0271b1886f34312810b7faece9840511c6e0739b24bc4425b97e1598411da907"
+      "Size": 275652,
+      "Sha256": "4a607d943013a77e21df39532a4f08b60850475e93b19a4f1901283052c00a0f"
     },
     {
       "Path": "resources/gui/layouts/game/AnnouncementWindow.json",
-      "Size": 1633,
-      "Sha256": "bc24d71c066cff18c41b89a0d976106615b14429bcab10d0f7b1d6cbaf75acc0"
+      "Size": 1691,
+      "Sha256": "528b7c0f4e2a6f84e48014b98a06cf577fb72a8958da2cf3a8cf10ca1421318b"
     },
     {
       "Path": "resources/gui/layouts/game/BanMuteWindow.json",
-      "Size": 40658,
-      "Sha256": "4eae3db0969959aa1d2434eb9966968d6f5d84cdbd50a8a298582f0ab091fd55"
+      "Size": 41829,
+      "Sha256": "2386ded9b97d2df15d4aec71c4964809762864fce1535e645bc42dc22bf64eb5"
     },
     {
       "Path": "resources/gui/layouts/game/BankContextMenu.json",
-      "Size": 8274,
-      "Sha256": "c60ca51eda2b3bdb0ff849e655731a3ec5f90c5cfabdaa5ea2c4c0d8d5a4846f"
+      "Size": 8565,
+      "Sha256": "d8421a1c177b95cdc2df199d3445fb36254b2af8e0843203b6c85b31d8068269"
     },
     {
       "Path": "resources/gui/layouts/game/BankItem.json",
-      "Size": 2373,
-      "Sha256": "9f195edd791e1f24cee4fbb56868e4ac648ac6cdd70d3389f8dbde79a5eb8058"
+      "Size": 2457,
+      "Sha256": "a9263650fff6e2adda95f8260141176f5773a1f4c90e5bf3a7db02445225b787"
     },
     {
       "Path": "resources/gui/layouts/game/BankWindow.json",
@@ -6715,28 +6715,28 @@
     },
     {
       "Path": "resources/gui/layouts/game/CharacterWindow.json",
-      "Size": 209039,
-      "Sha256": "0f644a077ebef0a3d68d5172a9d41dae5146fe38758f06fbdaffc9e95ec06653"
+      "Size": 214416,
+      "Sha256": "5f3197278c27c6dd51a3652cbdcd50857aac8f130840c5d8fe4942b13911beae"
     },
     {
       "Path": "resources/gui/layouts/game/ChatContextMenu.json",
-      "Size": 8561,
-      "Sha256": "1144c1a1b999d141082c8526bef80f5b53f738c6e7d8c93fe39e740a5f90a9ae"
+      "Size": 8857,
+      "Sha256": "de84c6c42c8bcb8903e9a6be4318e83ea4e8e67d13671a9a677d4c0ab1d60c64"
     },
     {
       "Path": "resources/gui/layouts/game/ChatboxWindow.json",
-      "Size": 37368,
-      "Sha256": "4a4cec3289cc85cc87e5c984bf01c4e9912888daca9882b256e79fc93b587bbf"
+      "Size": 38536,
+      "Sha256": "e8448256654dccb3f2e5ae5c268769d992e8e9252779401fb4803b846d36d7d4"
     },
     {
       "Path": "resources/gui/layouts/game/CraftedItem.json",
-      "Size": 2433,
-      "Sha256": "59fa6ca520180f5febe91e1c1e27eed17a514ed6982381ec124f862e082c52e0"
+      "Size": 2517,
+      "Sha256": "44ee007043cae471677aaf0a48fd02310d977f3628fdab179619c2e85aea7d46"
     },
     {
       "Path": "resources/gui/layouts/game/CraftingIngredient.json",
-      "Size": 2433,
-      "Sha256": "dbdc7275cf2dc9d8dd0faebcfb8d63c03013f7fb3581bd76813bd3b3d6b2ecf3"
+      "Size": 2517,
+      "Sha256": "13ae457112a519e03a360abc5a3b83d17ea2875ba15c8b64335a75dd6d1d498f"
     },
     {
       "Path": "resources/gui/layouts/game/CraftingWindow.json",
@@ -6745,388 +6745,388 @@
     },
     {
       "Path": "resources/gui/layouts/game/CurrencyContext_c01100014e594e449f594552594e444f.json",
-      "Size": 8417,
-      "Sha256": "ffd66639a7829966813797d455395991adc3fffff1353bb25a2a5debcf589ee4"
+      "Size": 8713,
+      "Sha256": "6c31c9d898e049b576287b4cfc47fb048d4d873815f255495337de40bfda0fec"
     },
     {
       "Path": "resources/gui/layouts/game/CurrencyContext_c01100024e594e449f594552594e444f.json",
-      "Size": 8417,
-      "Sha256": "ffd66639a7829966813797d455395991adc3fffff1353bb25a2a5debcf589ee4"
+      "Size": 8713,
+      "Sha256": "6c31c9d898e049b576287b4cfc47fb048d4d873815f255495337de40bfda0fec"
     },
     {
       "Path": "resources/gui/layouts/game/CurrencyContext_c01100034e594e449f594552594e444f.json",
-      "Size": 8417,
-      "Sha256": "ffd66639a7829966813797d455395991adc3fffff1353bb25a2a5debcf589ee4"
+      "Size": 8713,
+      "Sha256": "6c31c9d898e049b576287b4cfc47fb048d4d873815f255495337de40bfda0fec"
     },
     {
       "Path": "resources/gui/layouts/game/DescriptionWindow.json",
-      "Size": 639,
-      "Sha256": "012a4f37b28781d241d27d75013bec6d74abf75c0f991862349fcd30d0d107f5"
+      "Size": 664,
+      "Sha256": "b1d2373d517514e653941f5fc976850eac617f596d30ea10a107971e4778ad58"
     },
     {
       "Path": "resources/gui/layouts/game/DescriptionWindowDescription.json",
-      "Size": 1304,
-      "Sha256": "bb230fa3b4a851ca2e64a49f0c761655521e8f2c3e1ced401175fbea4c0b98ef"
+      "Size": 1353,
+      "Sha256": "c58943867c0f538ae4d44637920f367a2454edf9301c34b942974e4fb41f4891"
     },
     {
       "Path": "resources/gui/layouts/game/DescriptionWindowDivider.json",
-      "Size": 652,
-      "Sha256": "5e04334964d78db9a06d8e0ce508b8953aa0aaf6fbcced224e85ea6d2cda3e42"
+      "Size": 677,
+      "Sha256": "f92c5be9665e26dfbd8bcf5518ce42a4765e47d24c7afae597632bbb9f7ad6cf"
     },
     {
       "Path": "resources/gui/layouts/game/DescriptionWindowHeader.json",
-      "Size": 5138,
-      "Sha256": "70df4be0e83f4e8da0c82709a92fba3eceb3b571c412f6d548b8d07742188d6c"
+      "Size": 5312,
+      "Sha256": "00d5c2022a5bbd0d744edce74bc01da34f28bb5f12798754472d38d3aef21dcd"
     },
     {
       "Path": "resources/gui/layouts/game/DescriptionWindowRowContainer.json",
-      "Size": 3564,
-      "Sha256": "6ce0e65d07ee2d28e5512c4832c47919439f5f85669baf3e5db5b608e5a87533"
+      "Size": 3681,
+      "Sha256": "76d96b0f3584601a35b7fc85a62d0da438c10b72258228aceabc7ccabad981f3"
     },
     {
       "Path": "resources/gui/layouts/game/Draggable.json",
-      "Size": 640,
-      "Sha256": "654bc9ac60a599fc0e71e74beb5f8cd35480bebd7ee1508d239b3e6e4c7a6442"
+      "Size": 665,
+      "Sha256": "2ea480a15626b2fcc6643fb6d7e5ac3d0dfd61bbccf7579c569e557b825667db"
     },
     {
       "Path": "resources/gui/layouts/game/EquipmentContextMenu.json",
-      "Size": 8416,
-      "Sha256": "65d7476f6200061d2259f3497481aadc15b08717c49c851c305ccad39a1064b9"
+      "Size": 8712,
+      "Sha256": "461e73127b8f8a6628ae0ae7b62218b055cf52a4ea207d75e4936a1edcbba5ea"
     },
     {
       "Path": "resources/gui/layouts/game/EquipmentItem.json",
-      "Size": 1090,
-      "Sha256": "26e2225a0eda94913e761e1b2f5c5be12712aea77ea32943256b80a76699587b"
+      "Size": 1130,
+      "Sha256": "8c74e1bf6fa9ff5eb7bcd73511dc53b791e77272e40880d0ee452a82b57eedfe"
     },
     {
       "Path": "resources/gui/layouts/game/EscapeMenu.json",
-      "Size": 8287,
-      "Sha256": "59b64dfc001c473fa6663d8066d1e9ae8db661e354131779bae58e41b8392dc1"
+      "Size": 8545,
+      "Sha256": "6d2b7db08901c6753b4f7c8a6dcec25fa3d7c8de0a1d81b676518dbdc26ec0e4"
     },
     {
       "Path": "resources/gui/layouts/game/EscapeMenuWindow_online.json",
-      "Size": 14534,
-      "Sha256": "46153f979ed26e822b340a8ca656520c298349d876f3a5f5770c54c40f85d207"
+      "Size": 14964,
+      "Sha256": "0dab48d17a7e2f7da3b896653612236e79434892962462f88e56116b64317224"
     },
     {
       "Path": "resources/gui/layouts/game/EventDialogWindow_1Response.json",
-      "Size": 28921,
-      "Sha256": "fb858d32f6c5099a9adde14f8472a46327ee3c6e45c8d8452dda40cda83db2bd"
+      "Size": 29796,
+      "Sha256": "753c1a1736191335c45c361706c7cbd9ad49606e036db7c18aa128f7f2cd00f1"
     },
     {
       "Path": "resources/gui/layouts/game/EventDialogWindow_3Responses.json",
-      "Size": 28922,
-      "Sha256": "129e0046ef469e06874a2badd2a1de62d63f74822e2d71496110b6ac31e33e2b"
+      "Size": 29797,
+      "Sha256": "d77259bed1529219354a5d1aa879302f452cba2c6fd688cead25fa38ca34c40a"
     },
     {
       "Path": "resources/gui/layouts/game/EventDialogWindow_4Responses.json",
-      "Size": 29065,
-      "Sha256": "fcc22f251c19d60d3473f0c56d3830983e8ab3c6996ec72316855ad6eb96e7a7"
+      "Size": 29940,
+      "Sha256": "1a7cc334871c0a7d9d8fbae2fc20fb17af9adea056fa1ce8dac61869b33a5e92"
     },
     {
       "Path": "resources/gui/layouts/game/FriendContextMenu.json",
-      "Size": 8452,
-      "Sha256": "b5f3bec29ee7e1b3dda7e104321892308256d79dbeb8ae32568592260e30724c"
+      "Size": 8748,
+      "Sha256": "e3ab09ba5a8b7ef4788e567bdeba78dbe80e044eee4f8feebc6cf85cce747dd5"
     },
     {
       "Path": "resources/gui/layouts/game/FriendRow.json",
-      "Size": 8031,
-      "Sha256": "1ca28c2f87afdb2e5e4a8927ee2af7460e876d1b4d91f0fa45c865878fc345b6"
+      "Size": 8304,
+      "Sha256": "f94b79bec32d5fd3745eaf188eacf15125a2c31705d5bf4011dd39fcf739f1aa"
     },
     {
       "Path": "resources/gui/layouts/game/FriendsWindow.json",
-      "Size": 19253,
-      "Sha256": "d51111fc9d1e40c4ff8f92e0addd6e47511b074f6027349c7e3d719ce0b991b2"
+      "Size": 19806,
+      "Sha256": "7a7e6350605cd23605f853f4da0427e447a4cdd650b1362dda9025abbb00a7a5"
     },
     {
       "Path": "resources/gui/layouts/game/GuildContextMenu.json",
-      "Size": 8561,
-      "Sha256": "2ae1c535b81044758665283129c58e6610bf395143ddeba87e226a7a17f261b4"
+      "Size": 8857,
+      "Sha256": "efc76a3dd9a13d56f3b8498a006417d3d0ecd814462e91b75d712aa61eb408db"
     },
     {
       "Path": "resources/gui/layouts/game/GuildMemberRow.json",
-      "Size": 1403,
-      "Sha256": "d90e4d8d13e3e0ba3cf3d69fe99a4151854d78790ff2a3398224d74965761cb2"
+      "Size": 1455,
+      "Sha256": "c699d9a28a0d244f17996f800390c550673a338377f9c5e6adc7b2de60cdf3e1"
     },
     {
       "Path": "resources/gui/layouts/game/GuildWindow.json",
-      "Size": 22903,
-      "Sha256": "14edae7da548ea3e1af659575f779970eaaf9e4f1cc10972e50fa787b4f7efa6"
+      "Size": 23558,
+      "Sha256": "8bc69bef07bfcb4de6d9dc686e04ae8f809646e850e02f6dd73dd040862d2bfd"
     },
     {
       "Path": "resources/gui/layouts/game/HotBarWindow.json",
-      "Size": 129859,
-      "Sha256": "2b521819da62137315299565a1106bc6104e1cc2074b3a56ccaf248d4db6e7c5"
+      "Size": 133807,
+      "Sha256": "a0570b13c9862316e5578bb4624e55b3a04303a90a49536da228d057fbd4d6d7"
     },
     {
       "Path": "resources/gui/layouts/game/InventoryContextMenu.json",
-      "Size": 8417,
-      "Sha256": "34c50c1f5bdef682f0b61aafa529980b827235a1a4d4e38216c4021c8af476f8"
+      "Size": 8713,
+      "Sha256": "85bbd5e051e9cdbbc281bdb31ac632ce68768fd184df7378be652d6e337baa10"
     },
     {
       "Path": "resources/gui/layouts/game/InventoryItem.json",
-      "Size": 4219,
-      "Sha256": "d124f6e67f135321785887299f3a9481d817fb88a3facbcfd8093dae45c995e0"
+      "Size": 4365,
+      "Sha256": "8afac03de401050639f652b4ac3052c9f3e55080888da58af9df6e5604662bf8"
     },
     {
       "Path": "resources/gui/layouts/game/InventoryWindow.json",
-      "Size": 16844,
-      "Sha256": "4b31f683971e5a07aed6544c56b4ffd28120e75f2e193322fcac9d1290099470"
+      "Size": 17334,
+      "Sha256": "f4f5d02d05f5105c5c35d9c0c23cf6421cb12cf7921585a5a7e128a7ea7b2930"
     },
     {
       "Path": "resources/gui/layouts/game/MapItemIcon.json",
-      "Size": 2456,
-      "Sha256": "65e6e2651c521e811b2e7ff4961a09ae6bce0e525f68d86a11e568b0d00d6a03"
+      "Size": 2540,
+      "Sha256": "ed618dcc0ae090ff63be9fdfcb4f86e5dfeda4e990c240c9cff2e4208a729adf"
     },
     {
       "Path": "resources/gui/layouts/game/MapItemWindow.json",
-      "Size": 12417,
-      "Sha256": "7ce2ffcb27b5ca03aca5f1409a1f7c80fa24bdb2c1c3a357e0496a7e7a62ccb2"
+      "Size": 12802,
+      "Sha256": "55f28af68172111baf3f94910fc2531bf8478b05086557b9a4d3083e4571dd07"
     },
     {
       "Path": "resources/gui/layouts/game/MenuContainer.json",
-      "Size": 10473,
-      "Sha256": "61a7eec214a3fe62731bc69dbd25a74bcb5c1bb60697d039108b9c0601ae8050"
+      "Size": 10820,
+      "Sha256": "bc64d86850c5b64aa27e0fa0f6a6fc27675deef1fb8b3e057baf0454bf67a6f3"
     },
     {
       "Path": "resources/gui/layouts/game/PartyHudContextMenu.json",
-      "Size": 8400,
-      "Sha256": "2359f499c9ef1eb83b791845fdbd6d1d06e6e01b58fa3afca80020e8e3808f17"
+      "Size": 8696,
+      "Sha256": "13bee73fba9e5e741aefcca5b06601e5e7d1c26fdb5d0e701ebf6f7353720bb6"
     },
     {
       "Path": "resources/gui/layouts/game/PartyWindow.json",
-      "Size": 68082,
-      "Sha256": "2d712ce9aba4090a23fbeed953611c8ec8b5e420e3e9ae05b2234d75138a982c"
+      "Size": 70196,
+      "Sha256": "722b7736cc0202543f15d65441f7ac0ce4248dd8fc7667d4a52708a709ace255"
     },
     {
       "Path": "resources/gui/layouts/game/PlayerBox.json",
-      "Size": 19055,
-      "Sha256": "8ad6dc542555391c526ddc2b644d0fd93c6bfbdf974cb171e6dffa5b9fc6e509"
+      "Size": 19628,
+      "Sha256": "937399f0392e11b2f39adf41d7133e374d581da9ab15a703b190b1bc0da6043b"
     },
     {
       "Path": "resources/gui/layouts/game/PlayerStatusIcon.json",
-      "Size": 2246,
-      "Sha256": "2ac0cd23a76c7dfee2c9a840297779244335e557a5a78ccfe542ebb484e81a8f"
+      "Size": 2325,
+      "Sha256": "df053814ffc3153670892a4324202886d57c05699f4415cfdd02a0ffd92c6883"
     },
     {
       "Path": "resources/gui/layouts/game/PlayerStatusWindow.json",
-      "Size": 10096,
-      "Sha256": "12fd9f47902d525587986f5a54151a8fc876b83295b76290ac510065fac4649a"
+      "Size": 10410,
+      "Sha256": "bbd779d84fa105afe42e1621c87ad5ac7025a190ee43d92ad2144612d0750872"
     },
     {
       "Path": "resources/gui/layouts/game/QuestOfferWindow.json",
-      "Size": 28862,
-      "Sha256": "4b6eaa54c5ba366a81bf67efd91de8779de205faa1288176c84ba89d57e32ea7"
+      "Size": 29710,
+      "Sha256": "e2db7b2c01dcbb55d0b9f40222b5adb501832976489d0f69217fc690ef131823"
     },
     {
       "Path": "resources/gui/layouts/game/QuestsWindow.json",
-      "Size": 34804,
-      "Sha256": "71771771775143e1680b4907b34c35915ee54a4e592a62d4e38faa7b37f5973c"
+      "Size": 35856,
+      "Sha256": "d5e584b5f9751c89b6990cd288a2ae79a35d4b3e13d5017925198bd5d206e95e"
     },
     {
       "Path": "resources/gui/layouts/game/ShopContextMenu.json",
-      "Size": 8416,
-      "Sha256": "e952a4825389ebf1c0e7596dee86a2d28590700778b92920daca757be6d2a2d6"
+      "Size": 8712,
+      "Sha256": "8f86a9e160b34d1a6b4388e5971845725fcb2500cc06a8246e337496ffb231ea"
     },
     {
       "Path": "resources/gui/layouts/game/ShopItem.json",
-      "Size": 1450,
-      "Sha256": "b72dbb67aca02d5d4e46159c5d937feaa12f75ffd3d4a991e05566df4306aea0"
+      "Size": 1503,
+      "Sha256": "51fac93e7e34d6ea220e22ad867f0df6af7f2589be3a250cc012a81e54dd1d35"
     },
     {
       "Path": "resources/gui/layouts/game/ShopWindow.json",
-      "Size": 26709,
-      "Sha256": "229e77fe2e43fa11700e8bd5ad1ebe885b6c76d0e19963746b7ca8b261f619aa"
+      "Size": 27526,
+      "Sha256": "a9ffa2b0c66eb8a96e546ef529892c9b086d802fd39e44459e8b6764f1b3ed86"
     },
     {
       "Path": "resources/gui/layouts/game/Spell.json",
-      "Size": 2595,
-      "Sha256": "f185741ca97c691a9a2f9515df70dcf2899ceee3c5103ad2904048796fd4d141"
+      "Size": 2681,
+      "Sha256": "6c4289717482f718e9a32d473f14bc24617e5b636a0a1fc09bb8739c817b90f8"
     },
     {
       "Path": "resources/gui/layouts/game/SpellContextMenu.json",
-      "Size": 8417,
-      "Sha256": "ffd66639a7829966813797d455395991adc3fffff1353bb25a2a5debcf589ee4"
+      "Size": 8713,
+      "Sha256": "6c31c9d898e049b576287b4cfc47fb048d4d873815f255495337de40bfda0fec"
     },
     {
       "Path": "resources/gui/layouts/game/SpellItem.json",
-      "Size": 2373,
-      "Sha256": "6fbffb95b2b143c9d5d7f6754bbec32109effe2c23cb185abe1acd2f823a27d7"
+      "Size": 2457,
+      "Sha256": "c34dd8f812c2ee39afc2b66d42ae867532f52ce8759bdd1d8fa285778c0715c4"
     },
     {
       "Path": "resources/gui/layouts/game/SpellStatusIcon.json",
-      "Size": 2379,
-      "Sha256": "ecd21afa348c7e93aaad9101258c835703a95dcd42f241165c3cfdc56e344856"
+      "Size": 2463,
+      "Sha256": "f625e1e114cac11e7d25df515d948e48136a870aec02cc4f8e56382e05c683df"
     },
     {
       "Path": "resources/gui/layouts/game/SpellsWindow.json",
-      "Size": 43744,
-      "Sha256": "bb859b110e5979f727bb715482f928e9d40c88ef8a580266f966e030c2e56091"
+      "Size": 44927,
+      "Sha256": "367d2fd2e8ab97c822a9311d8c7c5420eeeea5d408ec542f7743dbc41cc886fd"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox.1024x720.json",
-      "Size": 12243,
-      "Sha256": "255198aafdbcbe065d9837a63bb55e0fb284645aa47639b8444ad58192f0b407"
+      "Size": 12674,
+      "Sha256": "9d8c52cf32198b18c86ff37a1996c849f2e9f502d39344a017af9d7f1d85554b"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox.1024x768.json",
-      "Size": 12243,
-      "Sha256": "255198aafdbcbe065d9837a63bb55e0fb284645aa47639b8444ad58192f0b407"
+      "Size": 12674,
+      "Sha256": "9d8c52cf32198b18c86ff37a1996c849f2e9f502d39344a017af9d7f1d85554b"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox.800x600.json",
-      "Size": 12243,
-      "Sha256": "255198aafdbcbe065d9837a63bb55e0fb284645aa47639b8444ad58192f0b407"
+      "Size": 12674,
+      "Sha256": "9d8c52cf32198b18c86ff37a1996c849f2e9f502d39344a017af9d7f1d85554b"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox.json",
-      "Size": 12243,
-      "Sha256": "255198aafdbcbe065d9837a63bb55e0fb284645aa47639b8444ad58192f0b407"
+      "Size": 12674,
+      "Sha256": "9d8c52cf32198b18c86ff37a1996c849f2e9f502d39344a017af9d7f1d85554b"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox_1024x720.json",
-      "Size": 11252,
-      "Sha256": "d6c74402d42912a4883b5975c3bcd38fa9e21bc972d56efeee4c956893ec2a43"
+      "Size": 11649,
+      "Sha256": "7d6f29baa25487b8d0d103f5adc736d3f6affc6d50e685162cc4c10a8f9d0184"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox_1024x768.json",
-      "Size": 11252,
-      "Sha256": "d6c74402d42912a4883b5975c3bcd38fa9e21bc972d56efeee4c956893ec2a43"
+      "Size": 11649,
+      "Sha256": "7d6f29baa25487b8d0d103f5adc736d3f6affc6d50e685162cc4c10a8f9d0184"
     },
     {
       "Path": "resources/gui/layouts/game/TargetBox_800x600.json",
-      "Size": 11252,
-      "Sha256": "d6c74402d42912a4883b5975c3bcd38fa9e21bc972d56efeee4c956893ec2a43"
+      "Size": 11649,
+      "Sha256": "7d6f29baa25487b8d0d103f5adc736d3f6affc6d50e685162cc4c10a8f9d0184"
     },
     {
       "Path": "resources/gui/layouts/game/TargetContextMenu.json",
-      "Size": 8560,
-      "Sha256": "83893dc28db4f175025494f62344e7a42dc7926a4e6f75a802214a2cdb8c049e"
+      "Size": 8856,
+      "Sha256": "c91218f6032db3301d14c967b672d5104d61f96b2c1468fc08a888a6d8c021db"
     },
     {
       "Path": "resources/gui/layouts/game/TargetStatusIcon.json",
-      "Size": 2064,
-      "Sha256": "d7e90f132917b42f41552fcb79e8077f07ecc10cbb9d2442c231fd400458f197"
+      "Size": 2137,
+      "Sha256": "8127a2e074e5ce0b57d9bca80e43082ee95beb58a963cbf73f422557c1ec992f"
     },
     {
       "Path": "resources/gui/layouts/game/TheirTradeItem.json",
-      "Size": 2415,
-      "Sha256": "1061810b7195947fbf4e2319a7762a4051089f0392f8119296b03b73e0ad862d"
+      "Size": 2499,
+      "Sha256": "41059c34c298076d00ffd06df3151c556f374c216ba9c095ef3c5092245199b0"
     },
     {
       "Path": "resources/gui/layouts/game/TradeContextMenu.json",
-      "Size": 8565,
-      "Sha256": "45304b1997ec0caa518e264478efa7be912531b745de6361856ad21f15b7e69e"
+      "Size": 8861,
+      "Sha256": "19c470ebe45294188b08c010b5cd5df8ccd1e948a948e3b71e7145561b7daec5"
     },
     {
       "Path": "resources/gui/layouts/game/TradeWindow.json",
-      "Size": 40648,
-      "Sha256": "248f2cecbadbc6e4f9f87c9a22aa665b414417a578e8483d5995c285ab3ffc5a"
+      "Size": 41855,
+      "Sha256": "15f16a0c33c4a189e07e1b5903678cc9972d4c04be8fc6f7f64c9fcd02a587c2"
     },
     {
       "Path": "resources/gui/layouts/game/YourTradeItem.json",
-      "Size": 2435,
-      "Sha256": "d6207e3996dd926ab05b9da241fdd1e76c0e29d59dbe2b95a19553c89e70e088"
+      "Size": 2519,
+      "Sha256": "3c96719b3524a959becff5b3155336db262e2899d7bd6909d98949d1ba594bd1"
     },
     {
       "Path": "resources/gui/layouts/game/bagtabcontextmenu.json",
-      "Size": 8417,
-      "Sha256": "34c50c1f5bdef682f0b61aafa529980b827235a1a4d4e38216c4021c8af476f8"
+      "Size": 8713,
+      "Sha256": "85bbd5e051e9cdbbc281bdb31ac632ce68768fd184df7378be652d6e337baa10"
     },
     {
       "Path": "resources/gui/layouts/game/eventwindow.json",
-      "Size": 30900,
-      "Sha256": "e8525a604083a020a5bac2ce5adce22f7a13de9f5ca78c2ff827fd0346b99f69"
+      "Size": 31804,
+      "Sha256": "4eba819aa4df054106fa308666d0146640f288e9746913eab0c70f84ed1ed5da"
     },
     {
       "Path": "resources/gui/layouts/game/questprogresswindow.json",
-      "Size": 22828,
-      "Sha256": "44530bb5f7c01ba2f4cf66931c15e92b294a2a294ab7e8e9a1df36eff0d16d20"
+      "Size": 23502,
+      "Sha256": "74f2b2f1b166441b58a32a13921d290ce5ac4d389cb669400b98c5a98e3a00ee"
     },
     {
       "Path": "resources/gui/layouts/menu/CharacterCreationWindow.json",
-      "Size": 42607,
-      "Sha256": "79375a3764ef23612d0b31a96d9e998ef65e200ecf4f7adb571eff95f7e182ec"
+      "Size": 43763,
+      "Sha256": "9283550abebbd0dcac57056263e1be8be94ea70febff24d98d41bbd235b859ce"
     },
     {
       "Path": "resources/gui/layouts/menu/CharacterSelectionWindow.json",
-      "Size": 12023,
-      "Sha256": "eb2fec395a5dd106b8682340163742728dc126091728b71427ae79b617601e20"
+      "Size": 12396,
+      "Sha256": "398cff713784bdb6491c781e499416da2a8dc8f5f2bf027e78632ec569c8d3db"
     },
     {
       "Path": "resources/gui/layouts/menu/CreditsWindow.json",
-      "Size": 18363,
-      "Sha256": "220876abf6d2cfe1543b985b48d149637663bc02cf69847f7bd92a18d5c2a8b5"
+      "Size": 18900,
+      "Sha256": "460ba20d3796145694dde0cb6f0d98df8e6768d69adfc46995accb166ca89e9c"
     },
     {
       "Path": "resources/gui/layouts/menu/ForgotPasswordWindow.json",
-      "Size": 27095,
-      "Sha256": "9369cd75f430a42601b3367619210101d89eaf0388f37c917b31ed309ba3e83b"
+      "Size": 27845,
+      "Sha256": "767b786e5309ae38681bbc12ee0010f442e8af613e0450e9096e0da4116ae8a6"
     },
     {
       "Path": "resources/gui/layouts/menu/LoginWindow.json",
-      "Size": 46988,
-      "Sha256": "44bc4d99a19a4ddbfd32ba6901acf62c6db5d8cde3893f29c11d1581b2789fce"
+      "Size": 48149,
+      "Sha256": "98b61667616af25243aebbb1bc0ee7db771ffa36b6efcc6f26025b3bc2444fe9"
     },
     {
       "Path": "resources/gui/layouts/menu/Logo.json",
-      "Size": 661,
-      "Sha256": "38b63a79121047f39c6d1d658fefe1eb217c52306e37a2bf57830a960eeebdff"
+      "Size": 686,
+      "Sha256": "ae468e623b8a6edd089bd4f31928b73079853f62f35d2610d8709927cd158d24"
     },
     {
       "Path": "resources/gui/layouts/menu/LogoGlow.json",
-      "Size": 652,
-      "Sha256": "714ce4ab3e1172ef65a32c73b0c9c2c960270ab9a3677249c9df757e73fe2674"
+      "Size": 677,
+      "Sha256": "a9ce6ba2adb228bf275f80b91eb3c89a25f68783da93854b6cf5ae7f12153bd6"
     },
     {
       "Path": "resources/gui/layouts/menu/MainMenuWindow_online.json",
-      "Size": 13728,
-      "Sha256": "e05b010fb282a7c3328b92e09c84a5ac58d435b02b01adb3b8dac0266f3215fe"
+      "Size": 14145,
+      "Sha256": "2fe1163b429fa20e11cb1c60428c4cc990c87c1ed32564dedec9f82ee69ffec2"
     },
     {
       "Path": "resources/gui/layouts/menu/MainMenuWindow_singleplayer.json",
-      "Size": 11548,
-      "Sha256": "f55d35c8c45cefb0acf4d4f52cf43bbc33daa1f293baf26cd02cc1405720fff8"
+      "Size": 11918,
+      "Sha256": "5228e67f63c648d38683ececff0f219ebf6b28474f6d3e34dc20178e971f0eac"
     },
     {
       "Path": "resources/gui/layouts/menu/PasswordChangeWindowExistingPassword.json",
-      "Size": 23752,
-      "Sha256": "5a16e19266ee14b28fc6f816392acfed08167383b8dde7a601b071fa67e88cca"
+      "Size": 24400,
+      "Sha256": "64cfb6852ca5a4ce0d516c1b50dcd130f3e44c94df025cf1a473546264d443ac"
     },
     {
       "Path": "resources/gui/layouts/menu/PasswordChangeWindowResetToken.json",
-      "Size": 23752,
-      "Sha256": "4743f3854436f4061ff64c7e9f5db562f4b1263575989f45a1c3063b711093be"
+      "Size": 24400,
+      "Sha256": "730c928ae97477043d71418ac0c0f71cf1dc90043c392cf780e66b073d4ec568"
     },
     {
       "Path": "resources/gui/layouts/menu/RegistrationWindow.json",
-      "Size": 48078,
-      "Sha256": "9641952570509bb653cb4593077eb43f44afe1d903c425a869f1a17ec009748a"
+      "Size": 49282,
+      "Sha256": "7bc2ee5468dd4cf1ede92694858fbb3687926a46654a712c8a2b9a7fa20ad243"
     },
     {
       "Path": "resources/gui/layouts/menu/ResetPasswordWindow.json",
-      "Size": 13164,
-      "Sha256": "8ac6bdd4af783eb073d10972d308042f986efc32ca606effce6c289c18a5cde5"
+      "Size": 13569,
+      "Sha256": "a40c7363f33acd643880aea393fea21fa1c533c79bf066593ce7fb8ee5b5ba98"
     },
     {
       "Path": "resources/gui/layouts/menu/SelectCharacterWindow.json",
-      "Size": 35576,
-      "Sha256": "459b69660c560016fad3faa57ac96638fcaeb544fcab385847281e33acc0599e"
+      "Size": 36505,
+      "Sha256": "f37d8b2ce37ba41ccbe466ce53dbd910d1904b6254c9b72e4f0f4a39557e8c3e"
     },
     {
       "Path": "resources/gui/layouts/menu/ServerStatusArea.json",
-      "Size": 1629,
-      "Sha256": "b8d1cae3e4f5e5037bd706c526cec78904fb3d9b32e8b44294715b3084f32402"
+      "Size": 1687,
+      "Sha256": "3303b2422764d230ea888b96380743ba2ab9cc67fc9d7ee1d26d9b0a4deb6cea"
     },
     {
       "Path": "resources/gui/layouts/shared/AlertWindow_Okay.json",
-      "Size": 21045,
-      "Sha256": "79d5f68189f5261a3eb722fd134cd7926f944fa9c454fb67aeb64d76fecbfa71"
+      "Size": 21640,
+      "Sha256": "6d329fbd1cfdd6531cd770272cc904913cdc572c5de70d92179ae95918743d26"
     },
     {
       "Path": "resources/gui/layouts/shared/AlertWindow_YesNo.json",
-      "Size": 22653,
-      "Sha256": "786ce6ab167f24cc49cd3ad81e4d61d0f655aa2343eeec7baef50d7021e0ef53"
+      "Size": 23288,
+      "Sha256": "757a97d25f0f0104cf6527adde8b1c3f26eea0f183906ee52fc4df45be3e7097"
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox.json",
@@ -7135,43 +7135,43 @@
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox_NumericInput.json",
-      "Size": 23775,
-      "Sha256": "2f9aeb1cfcf937e5c2388a17813a0080df00158e0420954a9b5f57a7b64deef2"
+      "Size": 24443,
+      "Sha256": "c2416a25d2b45f6c996c7945b2a60ffd24407f7c3f8b5f34f42dc556e89c2242"
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox_NumericSliderInput.json",
-      "Size": 48694,
-      "Sha256": "458044bb08d83b4d430c740162949aa9c505562294e4c5bd55aa7d898a856f5a"
+      "Size": 49974,
+      "Sha256": "cdf5f11db4461c2e62a97763186415dcbe2d730f4cc819be7a566da1ee5db698"
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox_Okay.json",
-      "Size": 20415,
-      "Sha256": "9c58781243fde30261a936a8ce4adaa9675055a278ba6218b72ebd07a5350b15"
+      "Size": 21001,
+      "Sha256": "728de9e771be7a3216177083fecd83868dbe52bf9e72468633a70ea40caee7d7"
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox_TextInput.json",
-      "Size": 37271,
-      "Sha256": "002c71a837d6380b0b49e658134ddee2e7a27723b5b1d2d394f6a29f5d7f0513"
+      "Size": 38259,
+      "Sha256": "43983ae855e0861aa5f6f3b7410950848d79b1af4865f73dab6fc9059c8cf688"
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox_YesNo.json",
-      "Size": 22634,
-      "Sha256": "a37e2f220214602cd442e66c1c02a6a600ee984dd7a19c0617ed89e30526efa7"
+      "Size": 23269,
+      "Sha256": "d3f41f1ce504b749c46f87c7a6edca7b9edde211ba0632adce340a8850f76683"
     },
     {
       "Path": "resources/gui/layouts/shared/InputBox_YesNoCancel.json",
-      "Size": 23647,
-      "Sha256": "46ac04a6fc844ef77c18061f339e447bdc06e6e2869a1d6329d8c0e5c5462d0a"
+      "Size": 24322,
+      "Sha256": "2cb1d3885bef12b9d81641f701cec9327d8d3ad2b454b30de8d8959d2853aaa8"
     },
     {
       "Path": "resources/gui/layouts/shared/QuitWindow_YesNo.json",
-      "Size": 22630,
-      "Sha256": "b1d546293896a2bf6a2d3416f9985037463b9469941640f5aa2e8eede12b5e88"
+      "Size": 23265,
+      "Sha256": "cd4c899d37584103a009830bf912fc022758cc4c43d37723664c623ce3145185"
     },
     {
       "Path": "resources/gui/layouts/shared/SettingsWindow.json",
-      "Size": 442260,
-      "Sha256": "efa6c75c9b4c10424257c7ec81215ce169205bcb4249d09404b69421ce261696"
+      "Size": 451128,
+      "Sha256": "0ddd9e80483b10c2bbb42eb2aafae9e621e5209ee471b44e9e952017e98e46a3"
     },
     {
       "Path": "resources/gui/login_button_v2.png",
@@ -25839,11 +25839,6 @@
       "Sha256": "ca8aa07ad623cb3a5c1a014e6f6462b9113a42e539968b32cac75f66a4c59493"
     },
     {
-      "Path": "resources/paperdolls/hair_2_hurt.png~bak",
-      "Size": 831,
-      "Sha256": "99d16711c74a0b7f0d9aa0b36f17ac65e8c7a7eedf2d8b6fab415782bbc3f5e0"
-    },
-    {
       "Path": "resources/paperdolls/hair_2_idle.png",
       "Size": 1907,
       "Sha256": "f00662590227d2d4b8e623c765d229f85508bdf8146593eaf21fcc0a9103b68c"
@@ -26617,11 +26612,6 @@
       "Path": "resources/paperdolls/hair_9_hurt.png",
       "Size": 846,
       "Sha256": "ca8aa07ad623cb3a5c1a014e6f6462b9113a42e539968b32cac75f66a4c59493"
-    },
-    {
-      "Path": "resources/paperdolls/hair_9_hurt.png~bak",
-      "Size": 831,
-      "Sha256": "99d16711c74a0b7f0d9aa0b36f17ac65e8c7a7eedf2d8b6fab415782bbc3f5e0"
     },
     {
       "Path": "resources/paperdolls/hair_9_idle.png",
@@ -33270,8 +33260,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_open_hood_female_hair_fit.json",
-      "Size": 3378,
-      "Sha256": "be59af5a377406f3da1bdc4ad53ed5730cb167588a1bbbdd50982da3162fc774"
+      "Size": 3473,
+      "Sha256": "b45725a445c0f06b9356e0c77e60f213abdfcffefa7a283ec799dea9461ca043"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_open_hood_female_hurt.png",
@@ -33495,8 +33485,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_open_hood_male_hair_fit.json",
-      "Size": 3374,
-      "Sha256": "cfedcfd36d03b260b6f8d9525e78c67bdd96c60caa40fb5b5b1ff94ac50ca95b"
+      "Size": 3469,
+      "Sha256": "5ab5c5eea39bfb9c43bc065beb8a077bb0953f18fe43f2f30baf901fbba3fe77"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_open_hood_male_hurt.png",
@@ -33720,8 +33710,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_veiled_hood_female_hair_fit.json",
-      "Size": 3369,
-      "Sha256": "96f590ff866b3d8c06ff5262efb2395ff78011d07a48f2c1b1d7a01116d043e5"
+      "Size": 3464,
+      "Sha256": "c73ec507c4138fb683e4feba6f52d55643bdd10fa322a08307dba46cb72f5bdf"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_veiled_hood_female_hurt.png",
@@ -33945,8 +33935,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_veiled_hood_male_hair_fit.json",
-      "Size": 3365,
-      "Sha256": "e10a7031c53745a1cc361c2292b547f76b95085f2fa38a0b72a9cd1a0c6ba559"
+      "Size": 3460,
+      "Sha256": "560c9e37c68c7bf78b047f00f82d895a052b6428fe62f44c7e5bf2032549dc90"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ashfold_veiled_hood_male_hurt.png",
@@ -34170,8 +34160,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_barleyfield_farmer_coif_female_hair_fit.json",
-      "Size": 3394,
-      "Sha256": "45202643049bc220340d4cdca7ea7774c94ece495fb0f1c4b6eaa4d2bbb74204"
+      "Size": 3489,
+      "Sha256": "01850905a74d86ec7095d4b408e58032966aac9f86dd3f0b8d3c599dd3fef615"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_barleyfield_farmer_coif_female_hurt.png",
@@ -34395,8 +34385,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_barleyfield_farmer_coif_male_hair_fit.json",
-      "Size": 3390,
-      "Sha256": "3f82f1b3e58b74f3ee3d8f03c68765a17cd13b8b394066521a411ce5dfe373f5"
+      "Size": 3485,
+      "Sha256": "a1cf71eb1c14273fadedda792a5959e4ddab59c0468c84167e25e9f0fe60ab20"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_barleyfield_farmer_coif_male_hurt.png",
@@ -34620,8 +34610,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_chef_gathered_coif_female_hair_fit.json",
-      "Size": 3339,
-      "Sha256": "a25d4093c36ace49c10ffd3f873da3931a05b3ed289ed4a450504ddc11ebcc7e"
+      "Size": 3434,
+      "Sha256": "d4ef824872d7bf2d1eb47d6eb35d6fefbea203767b3b4b150bd87fb1807e5469"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_chef_gathered_coif_female_hurt.png",
@@ -34845,8 +34835,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_chef_gathered_coif_male_hair_fit.json",
-      "Size": 3335,
-      "Sha256": "a0fd93505fff21b3e8644b7bfa61712b5c77be99b83c06e41a60f65d8470ce08"
+      "Size": 3430,
+      "Sha256": "429c9eabd5e6b897fcc4cd609e7842574298bc6c69358ae5cd2e50a3fb7996b0"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_chef_gathered_coif_male_hurt.png",
@@ -35070,8 +35060,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_fieldhand_knit_cap_female_hair_fit.json",
-      "Size": 3351,
-      "Sha256": "e6d6271452cd546b1e852105173eb2dddd95529508bbc1529c59a2c6a8100eff"
+      "Size": 3446,
+      "Sha256": "1518b75f6f7a6884a3956d63b70ed7ab48955b6d3dc98e6e2cb5388f90816b87"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_fieldhand_knit_cap_female_hurt.png",
@@ -35295,8 +35285,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_fieldhand_knit_cap_male_hair_fit.json",
-      "Size": 3347,
-      "Sha256": "8693713a37c1706dc6fdc58868ec80f86662a87105ff7e4eb651d16cc976761a"
+      "Size": 3442,
+      "Sha256": "1380798b28f267966b5b08336d34e5882eb9d68b67ad710cb07829d32c701c72"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_fieldhand_knit_cap_male_hurt.png",
@@ -35520,8 +35510,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ironside_barbute_female_hair_fit.json",
-      "Size": 3268,
-      "Sha256": "71f5e161c09f148bb840f851b2d0ed15ea103563e91332c2a30a2b1f1eb406a0"
+      "Size": 3363,
+      "Sha256": "af5802742d73a7091eb9e30c739519c4bfdc9dce00f544a21fac854a9426d34d"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ironside_barbute_female_hurt.png",
@@ -35745,8 +35735,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ironside_barbute_male_hair_fit.json",
-      "Size": 3264,
-      "Sha256": "c4c9a26634e341bfbf9ca323e57b2364f57f3b67940fce241c77e3cc83cb9870"
+      "Size": 3359,
+      "Sha256": "e6f664067a4827048b814559b7b3106dd1e17b936b88fa44bd28cc93898af82f"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ironside_barbute_male_hurt.png",
@@ -35970,8 +35960,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_redband_knot_cap_female_hair_fit.json",
-      "Size": 3347,
-      "Sha256": "66d00036fd706d28ea6b201766872988b7ab94b2dde683307d46c329b2168691"
+      "Size": 3442,
+      "Sha256": "2ff0b1c99e87250e026771d2d6ffcd90e2cca8b015ecdc6d065f5c73cc4c49b4"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_redband_knot_cap_female_hurt.png",
@@ -36195,8 +36185,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_redband_knot_cap_male_hair_fit.json",
-      "Size": 3343,
-      "Sha256": "57e91739749fb1b36b7672ae6eb1068fb7ee4832c13717c1c8a4838692c716ba"
+      "Size": 3438,
+      "Sha256": "00dfbc431acca384bdfa1fd685a780ff448381fc6b6b49a821158a6ffa2f54c0"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_redband_knot_cap_male_hurt.png",
@@ -36420,8 +36410,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ridgeleaf_felt_hat_female_hair_fit.json",
-      "Size": 3348,
-      "Sha256": "ee22c8317c1a1d120ddd04e5822b4055c720b00d2b867af905f994fa9d6d8a1f"
+      "Size": 3447,
+      "Sha256": "9637032e9483fb2835c728a264218e2177fca7860f08e16af04455c584c5c94e"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ridgeleaf_felt_hat_female_hurt.png",
@@ -36645,8 +36635,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ridgeleaf_felt_hat_male_hair_fit.json",
-      "Size": 3344,
-      "Sha256": "6ed8ed7c5f6b1e122c9ff0cba15e15705626251b4f498f5b8fa4de9520944df0"
+      "Size": 3443,
+      "Sha256": "ad7e379a28afffd031ead09e97a30fc9ad86e06d101ed8d3a9e2614163a7bdb9"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_ridgeleaf_felt_hat_male_hurt.png",
@@ -36870,8 +36860,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_round_leather_cap_female_hair_fit.json",
-      "Size": 3378,
-      "Sha256": "7abf74d17abd00a0abd5a58185238e891061ef7b5e90967398433b4915344d7f"
+      "Size": 3473,
+      "Sha256": "90d45e46fbd8dc80bf61726db59f5c55ce10e9d8d4924635c66a7e1eef635974"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_round_leather_cap_female_hurt.png",
@@ -37095,8 +37085,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_round_leather_cap_male_hair_fit.json",
-      "Size": 3374,
-      "Sha256": "af7a2c6fe6f2c0b57f0db3614930b37e259215b6d0bac121ecbccb1c3af2d990"
+      "Size": 3469,
+      "Sha256": "b6243bc5c6f3df92b35d8ebe4cf8d045112db439697e0a17b63b21aaf28c45e7"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_round_leather_cap_male_hurt.png",
@@ -37320,8 +37310,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_thornhide_horned_helm_female_hair_fit.json",
-      "Size": 3357,
-      "Sha256": "b7a6c09b56bc8a4f0ffd46942c4cbb5a1a41372c448a0492685d969a6a76de21"
+      "Size": 3452,
+      "Sha256": "4436d4396cb7dd8ba0c53c30eaec6712795b6afd60fce8c71e05b3308983f182"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_thornhide_horned_helm_female_hurt.png",
@@ -37545,8 +37535,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_thornhide_horned_helm_male_hair_fit.json",
-      "Size": 3353,
-      "Sha256": "56070a6e36fe2d9725f22591e3a1b9f648437d597a2aa355d1f3f46f8170aec2"
+      "Size": 3448,
+      "Sha256": "62031d6de0a108a8a266bf8f32222e862bb9018995c29b1799f18216c09c1cb3"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_thornhide_horned_helm_male_hurt.png",
@@ -37770,8 +37760,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_valeguard_armet_female_hair_fit.json",
-      "Size": 3265,
-      "Sha256": "e2de2c157832b97589babb73e22c4718d33fd591155b74bb2b6f8ccb137283c2"
+      "Size": 3360,
+      "Sha256": "88f7baa906c8bb9641fbe33000fb69758e7a0d8a4b6be879727c702e8ef087f8"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_valeguard_armet_female_hurt.png",
@@ -37995,8 +37985,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_valeguard_armet_male_hair_fit.json",
-      "Size": 3261,
-      "Sha256": "2bb7121d2c1efc195b6ae97397f2dd063dc23edbbb31e37b43213ef23e714768"
+      "Size": 3356,
+      "Sha256": "ffc7d954ae6f2578117a5681a4d9806e15720eb0f71df315fdbd0140efab6a2e"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_valeguard_armet_male_hurt.png",
@@ -38220,8 +38210,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_wispwood_wizard_hat_female_hair_fit.json",
-      "Size": 3304,
-      "Sha256": "dbdba0284ff6d5a8f51d6c6199b3d41526cae300d9151421920c73f7174b6c3f"
+      "Size": 3402,
+      "Sha256": "cf2615e2fc4eaf9036a6694c59bf2b8b1e80073dc9df4f651d46ac5c560d3dc0"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_wispwood_wizard_hat_female_hurt.png",
@@ -38445,8 +38435,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_raven_wispwood_wizard_hat_male_hair_fit.json",
-      "Size": 3300,
-      "Sha256": "ad0a38658c00940ccaebd4e06c3b881a2848395ec5c6895055c89ef7dc922c97"
+      "Size": 3398,
+      "Sha256": "5828191dec5030fe22e569dde1a8b7221116cce0497930e6eecc306b307dc172"
     },
     {
       "Path": "resources/paperdolls/helmet_raven_wispwood_wizard_hat_male_hurt.png",
@@ -38900,8 +38890,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_sunfield_straw_female_hair_fit.json",
-      "Size": 3334,
-      "Sha256": "28758828220daf4a81a504385878c1b1cb6ac94592cb457e464880c12201285e"
+      "Size": 3429,
+      "Sha256": "c9f7c46162646afc20c09d02bf2ba39d3d46c3fdca521bc3bc260994b7e65a9a"
     },
     {
       "Path": "resources/paperdolls/helmet_sunfield_straw_female_hurt.png",
@@ -39125,8 +39115,8 @@
     },
     {
       "Path": "resources/paperdolls/helmet_sunfield_straw_male_hair_fit.json",
-      "Size": 3330,
-      "Sha256": "d37d2ebb0f50360b0bb7fb28778a6c5a5bbb9d95aad77e8db0e11a14f19ab9b9"
+      "Size": 3425,
+      "Sha256": "54f03bdb8c689e3b293f63d94d7863125acc8cd8a63709553cdd224d33a84103"
     },
     {
       "Path": "resources/paperdolls/helmet_sunfield_straw_male_hurt.png",
@@ -47165,8 +47155,8 @@
     },
     {
       "Path": "resources/postprocess.json",
-      "Size": 535,
-      "Sha256": "6c21a951da0cd5cba384c866c6484eca5ad37ad20f86b07af28360cc3b95e9ec"
+      "Size": 555,
+      "Sha256": "58a0a6f4f4216465bf8a8f4bfe023ac70b60f931f5d2493dc8cfb699b4714d2f"
     },
     {
       "Path": "resources/sounds/armor-light.wav",
