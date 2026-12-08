@@ -1,0 +1,4 @@
+{
+  "idle":   { "loopMs": 2400 },
+  "attack": { "scale": 1.4 }
+}

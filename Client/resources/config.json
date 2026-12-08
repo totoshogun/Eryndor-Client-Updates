@@ -19,7 +19,7 @@
   "MenuBackground": [
     "menu_crystal_background.png"
   ],
-  "MenuBackgroundDisplayMode": "Cover",
+  "MenuBackgroundDisplayMode": "Default",
   "MenuBackgroundFrameInterval": 50,
   "IntroImages": [],
   "UpdateUrl": null,
@@ -60,6 +60,9 @@
   "FallbackHairHelmets": [],
   "FallbackHairPokeTolerance": 3,
   "ForceFallbackHairStyles": [],
+  "EyewearPaperdolls": [
+    "helmet_gemologist_goggles"
+  ],
   "GatherAnimations": {
     "Axe": "Woodcut",
     "Pickaxe": "Mine",

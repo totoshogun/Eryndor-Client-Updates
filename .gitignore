@@ -1,19 +1,33 @@
-Client.rar
-*.rar
-*.zip
-*.7z
-# Local publishing helper; never include it in the release repository.
-/PUBLISH-UPDATE.bat
-# Local cleanup script; never include it in the release repository.
-/CleanupClient.bat
-# Local backup created while changing the publisher; do not upload it.
-/_backups/publisher-before-exclusion-20260915/
-# Client-local runtime/build state and server-only data; never publish these.
+# This repository is the player download. Only the Client folder is ever uploaded:
+# everything else here (publish and sync scripts, logs, backups) stays on this PC.
+/*
+!/.gitignore
+!/Client/
+
+# Never part of a player download. Same list as sync-client.ps1: change both together.
 /Client/.eryndor/
 /Client/logs/
 /Client/obj/
 /Client/bin/
+/Client/Properties/
 /Client/screenshots/
 /Client/crash-reports/
-/Client/resources/gamedata.db
-/Client/resources/*.bak
+/Client/app.manifest
+/Client/exploration_data.json
+/Client/*.xml
+/Client/Launcher/*.xml
+/Client/resources/gamedata.db*
+/Client/resources/editor_strings.json
+/Client/resources/gui/target_window_backup.png
+*.cs
+*.csproj
+*.log
+*.pdb
+*.tmp
+*.bak
+*.bak_*
+*.bak-*
+*.bak.*
+*.rar
+*.zip
+*.7z

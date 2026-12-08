@@ -82,7 +82,7 @@
       "RightMouseClickSound": null,
       "Children": {
         "PlayerHudHpFill": {
-          "Bounds": "30,13,208,14",
+          "Bounds": "23,13,218,14",
           "Dock": "None",
           "Padding": "0,0,0,0",
           "AlignmentEdgeDistances": "0,0,0,0",
@@ -108,7 +108,7 @@
           "RightMouseClickSound": null
         },
         "PlayerHudHpLabel": {
-          "Bounds": "30,10,208,18",
+          "Bounds": "23,11,218,18",
           "Dock": "None",
           "Padding": "0,0,0,0",
           "AlignmentEdgeDistances": "0,0,0,0",
@@ -167,7 +167,7 @@
       "RightMouseClickSound": null,
       "Children": {
         "PlayerHudMpFill": {
-          "Bounds": "30,13,208,14",
+          "Bounds": "23,13,218,14",
           "Dock": "None",
           "Padding": "0,0,0,0",
           "AlignmentEdgeDistances": "0,0,0,0",
@@ -193,7 +193,7 @@
           "RightMouseClickSound": null
         },
         "PlayerHudMpLabel": {
-          "Bounds": "30,10,208,18",
+          "Bounds": "23,11,218,18",
           "Dock": "None",
           "Padding": "0,0,0,0",
           "AlignmentEdgeDistances": "0,0,0,0",
@@ -226,7 +226,7 @@
       }
     },
     "PlayerHudExpBackground": {
-      "Bounds": "150,116,460,24",
+      "Bounds": "150,116,460,25",
       "Dock": "None",
       "Padding": "0,0,0,0",
       "AlignmentEdgeDistances": "0,0,0,0",
@@ -252,7 +252,7 @@
       "RightMouseClickSound": null,
       "Children": {
         "PlayerHudExpFill": {
-          "Bounds": "35,9,390,5",
+          "Bounds": "23,10,414,7",
           "Dock": "None",
           "Padding": "0,0,0,0",
           "AlignmentEdgeDistances": "0,0,0,0",
@@ -278,7 +278,7 @@
           "RightMouseClickSound": null
         },
         "PlayerHudExpLabel": {
-          "Bounds": "0,2,460,18",
+          "Bounds": "0,4,460,18",
           "Dock": "None",
           "Padding": "0,0,0,0",
           "AlignmentEdgeDistances": "0,0,0,0",

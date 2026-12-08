@@ -287,6 +287,11 @@
   "BackgroundTemplate": null,
   "ItemTextColor": "",
   "ItemHoveredTextColor": "",
+  "IconMarginDisabled": true,
+  "ItemNormalImage": null,
+  "ItemHoveredImage": null,
+  "ItemClickedImage": null,
+  "ItemDisabledImage": null,
   "ItemFontName": "sourcesansproblack",
   "ItemFontSize": 10
 }

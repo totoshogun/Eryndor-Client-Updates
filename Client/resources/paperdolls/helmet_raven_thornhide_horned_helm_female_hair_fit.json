@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "helmet_base": "helmet_raven_thornhide_horned_helm_female",
+  "design_id": "raven_thornhide_horned_helm",
+  "gender": "female",
+  "head_cells_checked": 316,
+  "selection_scope": "one choice for the entire animation set, not per frame",
+  "unknown_hairstyle": "fitted_hair_2",
+  "hair_decisions": {
+    "hair_1": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_1",
+      "original_max_pokes": 81,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_2": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_2",
+      "original_max_pokes": 10,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_3": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_3",
+      "original_max_pokes": 46,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_4": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_4",
+      "original_max_pokes": 80,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_5": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_5",
+      "original_max_pokes": 34,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_6": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_6",
+      "original_max_pokes": 36,
+      "original_failing_cells": 146,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_7": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_7",
+      "original_max_pokes": 81,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_8": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_8",
+      "original_max_pokes": 81,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    },
+    "hair_9": {
+      "selected_display": "fitted_hair_2",
+      "saved_hairstyle": "hair_9",
+      "original_max_pokes": 10,
+      "original_failing_cells": 316,
+      "hair_2_max_pokes": 10,
+      "selected_max_pokes": 0,
+      "selection_scope": "one choice for all poses/directions; never per-frame"
+    }
+  },
+  "approved_original_styles": [],
+  "bake_report": "generated_assets/raven_headgear_lab/level_gear_trial_v79d/baked/build_report.json",
+  "bake_report_sha256": "8c92ca7385b27bcc7b693566ed43c3a88f81aac5fd9648c7e0352b91394415f0"
+}

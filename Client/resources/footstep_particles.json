@@ -1,6 +1,7 @@
 {
   "affectsPlayers": true,
   "affectsNpcs": true,
+  "debugWaterCapture": false,
   "tilesets": {
     "clif2.png": "#3d6b2a"
   }

@@ -3,6 +3,19 @@
   "enableColorGrading": false,
   "enablePlayerFeedbackEffects": true,
   "enableWorldDepthEnhancement": true,
-  "bloomIntensity": 0.25,
-  "colorGradingWarmth": 0.06
+  "enableCrt": false,
+  "crtIntensity": 0.9,
+  "crtCurvature": 0.07,
+  "crtScanlineAmount": 0.75,
+  "crtMaskAmount": 0.2,
+  "crtAberration": 0.0016,
+  "crtVignette": 0.35,
+  "bloomIntensity": 0.6,
+  "bloomThreshold": 0.55,
+  "bloomKnee": 0.25,
+  "bloomExtractGain": 2,
+  "colorGradingWarmth": 0.06,
+  "enableSurfaceLighting": true,
+  "surfaceLightingStrength": 1,
+  "surfaceLightingSunRelief": 0.22
 }
