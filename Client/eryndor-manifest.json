@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "Version": "2026.12.08.190800",
+  "Version": "2026.12.08.201824",
   "Repository": "totoshogun/Eryndor-Client-Updates",
   "Branch": "main",
   "ProtectedPaths": [
@@ -43,13 +43,13 @@
     },
     {
       "Path": "Eryndor Client.dll",
-      "Size": 685056,
-      "Sha256": "20703a57f113b39fe0ba85ff62107d34fb9bbeab859862250c466a492cef8109"
+      "Size": 655360,
+      "Sha256": "0c06cc972f22affb1bd1450dcd1a957bfed1447f0ed8abbae41ef49f0552db25"
     },
     {
       "Path": "Eryndor Client.exe",
-      "Size": 9747968,
-      "Sha256": "184ab3afcc7c8582bf95c184738820f22311b0fea5e85035bfa2b54025fdba96"
+      "Size": 9834496,
+      "Sha256": "4940cafdf8197e953e7030b25321057dcf5b06b32543c32dd4886e0391db2d4a"
     },
     {
       "Path": "Eryndor Client.runtimeconfig.json",
@@ -68,13 +68,13 @@
     },
     {
       "Path": "Intersect Client Core.dll",
-      "Size": 19507712,
-      "Sha256": "4af62fc6580009a873880ea789a5037e209606d00a6b94af08296a2b9d732c79"
+      "Size": 19275264,
+      "Sha256": "e1bb66f11ccc4431bdfd0bf08b97c324ec2267357fdf75b25e0ba408321bb77b"
     },
     {
       "Path": "Intersect Core.dll",
-      "Size": 813056,
-      "Sha256": "748c0dddf7cac8d9b25a7abb5bb53196325b6b2d025a3f816ce790b95da88a9f"
+      "Size": 580096,
+      "Sha256": "df118eb4d8bce354b9d8e00232478042da8f7b57e8ffb1cff21984b5463fe5fc"
     },
     {
       "Path": "Intersect.Building.dll",
@@ -83,23 +83,23 @@
     },
     {
       "Path": "Intersect.Client.Framework.dll",
-      "Size": 1359872,
-      "Sha256": "99fece1e25f3688ef8c008e86afaf5bf6e706c4186828c925f16e4f48b961719"
+      "Size": 1127424,
+      "Sha256": "e89344865eab14518b823fade102a1b12aac3d9523207d178141475e57a3a21f"
     },
     {
       "Path": "Intersect.Framework.Core.dll",
-      "Size": 1731584,
-      "Sha256": "ec33f34fca7f1fe562653f537ea9824b34c6e32436ede14be403e883ce5bd682"
+      "Size": 1499136,
+      "Sha256": "eb3d54fb6c15a3d83833a5d8e24b611dba6030146673885f8c6927fb1637230b"
     },
     {
       "Path": "Intersect.Framework.dll",
-      "Size": 730112,
-      "Sha256": "1e34746e20b341dbe3a58e7749aa53229a062376d4ca4ca769e76f0a1be89fb5"
+      "Size": 497664,
+      "Sha256": "fb3b883f1801534bfb5d581b8a9792ae3f4b524b2f098431ed7ebed3265dcffc"
     },
     {
       "Path": "Intersect.Network.dll",
-      "Size": 670208,
-      "Sha256": "feb8cf7acd3bd68f87a83877f2c2172f1406b1c0e2d6c5abdea413721d17b49d"
+      "Size": 437760,
+      "Sha256": "792c0db613a528c635753d0c5553ee9c2f6b087899ce7f0301042285e0691df7"
     },
     {
       "Path": "Intersect.Rsa.dll",
